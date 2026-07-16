@@ -1,0 +1,4 @@
+matplotlib
+openpyxl
+tkcalendar
+sqlite3
